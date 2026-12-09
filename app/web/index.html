@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script>
+      (() => {
+        const param = new URLSearchParams(window.location.search).get("scoutTheme");
+        const theme =
+          param || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      })();
+    </script>
+    <title>나의 첫 멘토링 포털</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <main id="app">
+      <p class="eyebrow">MY FIRST APP</p>
+      <h1>여기서 나만의 앱이 시작됩니다.</h1>
+      <p>Copilot에게 첫 화면을 설명하고, 이곳에서 결과를 확인하세요.</p>
+      <p class="hint">아직 로그인·멘토 목록 화면은 없습니다. 하나씩 직접 만들어 갑니다.</p>
+    </main>
+  </body>
+</html>
